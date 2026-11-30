@@ -1,29 +1,29 @@
 ### Hi, I'm Viktor Surin 👋
 
-**Full Stack Web Developer & AI Automation Specialist** based in Ukraine. I build and maintain web applications with Laravel and Yii2, develop WordPress sites, and automate workflows with APIs and AI.
+I'm a **web developer**. I build web applications with Laravel, develop WordPress sites, and customize OpenCart stores.
 
-**How I work**
+**What I do**
 
-- 🛠️ Take features from requirements through production, building APIs and integrations along the way.
-- 🤖 Automate document processing, from extracting PDF data to deploying a document recognition model on AWS.
-- 🔍 Troubleshoot production issues, optimize SQL queries, and integrate Elasticsearch for search.
-- 🤝 Lead small development teams, review code, and mentor junior developers.
+- **Laravel** — build backend features and APIs, and integrate third-party services.
+- **WordPress** — build and maintain websites and extend their functionality with PHP.
+- **OpenCart** — customize online stores to meet business needs.
 
-**Now building**
+I take features from requirements to release, troubleshoot production issues, and optimize SQL queries.
 
-- `Crazy Land` — a web application with a Laravel API, a Vue frontend, and a Docker Compose development environment.
+**AI and automation**
+
+I use AI agents to help with development and automate workflows. I connect tools via MCP, use skills for recurring tasks, and set up hooks to run checks automatically.
 
 **Stack**
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-C92C24?logo=laravel&logoColor=white)
-![Yii2](https://img.shields.io/badge/Yii2-28664E)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?logo=wordpress&logoColor=white)
-![Vue](https://img.shields.io/badge/Vue-236C51?logo=vuedotjs&logoColor=white)
+![OpenCart](https://img.shields.io/badge/OpenCart-0078A8)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-B52E27?logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-1768AC?logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-C24125?logo=git&logoColor=white)
 
 **Contact**
 
-📫 [viksurin1991@gmail.com](mailto:viksurin1991@gmail.com)
+✉️ [viksurin1991@gmail.com](mailto:viksurin1991@gmail.com) · 💬 [Telegram @SurinViktor](https://t.me/SurinViktor)
