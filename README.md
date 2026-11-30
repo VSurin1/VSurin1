@@ -27,4 +27,5 @@ I use AI agents to help with development and automate workflows. I connect tools
 **Contact**
 
 ✉️ [viksurin1991@gmail.com](mailto:viksurin1991@gmail.com) 
+
 💬 [Telegram @SurinViktor](https://t.me/SurinViktor)
